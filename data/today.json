@@ -1,17 +1,48 @@
 {
   "formato": "radar-legislativo-hoje-v1",
   "dia": "2026-12-07",
-  "consultadoEm": "2026-12-07T03:28:55.197Z",
+  "consultadoEm": "2026-12-07T13:06:01.617Z",
   "fuso": "America/Sao_Paulo",
   "escopo": "Apenas apresentações de matérias, votações e eventos com data do dia no horário de Brasília; não representa todas as tramitações federais. Senado: apresentações entre matérias atualizadas. Sem cobertura integral de votações e eventos do Senado ou de matérias do Congresso Nacional.",
   "fontesConsultadas": [
-    "camara-proposicoes",
     "senado-apresentacoes",
     "camara-votacoes",
     "camara-eventos"
   ],
-  "falhas": [],
-  "materias": [],
+  "falhas": [
+    {
+      "fonte": "camara-proposicoes",
+      "erro": "Fonte oficial indisponível (HTTP 429)"
+    }
+  ],
+  "materias": [
+    {
+      "key": "senado:176761",
+      "id": "176761",
+      "origem": "senado",
+      "casa": "Senado",
+      "tipo": "VET",
+      "numero": "00059",
+      "ano": "2026",
+      "ementa": "Veto parcial aposto ao Projeto de Lei nº 1.932, de 2021, que \"Altera a Lei nº 8.080, de 19 de setembro de 1990 (Lei\nOrgânica da Saúde), para determinar que o abastecimento de medicamentos e de produtos para a saúde nos entes da Federação seja controlado por meio de sistema integrado de acompanhamento em tempo real do consumo e do estoque\".",
+      "data": "2026-12-07",
+      "situacao": "",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176761"
+    },
+    {
+      "key": "senado:176760",
+      "id": "176760",
+      "origem": "senado",
+      "casa": "Senado",
+      "tipo": "VET",
+      "numero": "00058",
+      "ano": "2026",
+      "ementa": "Veto parcial aposto ao Projeto de Lei Complementar nº 230 de 2025, que \"Altera a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal), para vedar a limitação de empenho e movimentação financeira das despesas relativas ao Fundo de Universalização dos Serviços de Telecomunicações (Fust), e a Lei nº 9.998, de 17 de agosto de 2000, para os fins que especifica.\".",
+      "data": "2026-12-07",
+      "situacao": "",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176760"
+    }
+  ],
   "votacoes": [],
   "eventos": [
     {
