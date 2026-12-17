@@ -1,20 +1,16 @@
 {
   "formato": "radar-legislativo-hoje-v1",
   "dia": "2026-12-17",
-  "consultadoEm": "2026-12-17T05:49:44.280Z",
+  "consultadoEm": "2026-12-17T09:38:13.493Z",
   "fuso": "America/Sao_Paulo",
   "escopo": "Apenas apresentações de matérias, votações e eventos com data do dia no horário de Brasília; não representa todas as tramitações federais. Senado: apresentações entre matérias atualizadas. Sem cobertura integral de votações e eventos do Senado ou de matérias do Congresso Nacional.",
   "fontesConsultadas": [
     "camara-proposicoes",
+    "senado-apresentacoes",
     "camara-votacoes",
     "camara-eventos"
   ],
-  "falhas": [
-    {
-      "fonte": "senado-apresentacoes",
-      "erro": "The operation was aborted due to timeout"
-    }
-  ],
+  "falhas": [],
   "materias": [
     {
       "key": "camara:2667087",
@@ -225,6 +221,45 @@
       "situacao": "",
       "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667070",
       "api": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667070"
+    },
+    {
+      "key": "senado:177154",
+      "id": "177154",
+      "origem": "senado",
+      "casa": "Senado",
+      "tipo": "PL",
+      "numero": "05808",
+      "ano": "2026",
+      "ementa": "Altera o Anexo III da Lei nº 10.356, de 27 de dezembro de 2001, que dispõe sobre o Quadro de Pessoal e o Plano de Carreira do Tribunal de Contas da União.",
+      "data": "2026-12-17",
+      "situacao": "",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177154"
+    },
+    {
+      "key": "senado:177153",
+      "id": "177153",
+      "origem": "senado",
+      "casa": "Senado",
+      "tipo": "RQS",
+      "numero": "00961",
+      "ano": "2026",
+      "ementa": "Requer urgência para o Projeto de Lei nº 5.808, de 2026, nos termos dos arts. 336, III, e 338, III, do Regimento Interno do Senado Federal.  ",
+      "data": "2026-12-17",
+      "situacao": "",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177153"
+    },
+    {
+      "key": "senado:177152",
+      "id": "177152",
+      "origem": "senado",
+      "casa": "Senado",
+      "tipo": "PL",
+      "numero": "06377",
+      "ano": "2026",
+      "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), a Lei nº 8.038, de 28 de maio de 1990 (Lei de Processo nos Tribunais) e a Lei nº 13.869, de 5 de setembro de 2019 (Lei de Crimes de Abuso de Autoridade), para vedar o sigilo genérico em procedimentos e processos que envolvam agentes públicos e disciplinar o acesso parcial e a revisão periódica das restrições de publicidade.",
+      "data": "2026-12-17",
+      "situacao": "",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177152"
     }
   ],
   "votacoes": [],
