@@ -1,7 +1,7 @@
 {
   "formato": "radar-legislativo-hoje-v1",
-  "dia": "2026-12-19",
-  "consultadoEm": "2026-12-20T00:55:23.724Z",
+  "dia": "2026-12-20",
+  "consultadoEm": "2026-12-20T09:14:00.465Z",
   "fuso": "America/Sao_Paulo",
   "escopo": "Apenas apresentações de matérias, votações e eventos com data do dia no horário de Brasília; não representa todas as tramitações federais. Senado: apresentações entre matérias atualizadas. Sem cobertura integral de votações e eventos do Senado ou de matérias do Congresso Nacional.",
   "fontesConsultadas": [
@@ -11,22 +11,7 @@
     "camara-eventos"
   ],
   "falhas": [],
-  "materias": [
-    {
-      "key": "camara:2667630",
-      "id": "2667630",
-      "origem": "camara",
-      "casa": "Câmara",
-      "tipo": "SBT",
-      "numero": "1",
-      "ano": "0",
-      "ementa": "Parecer da Relatora, Dep. Rogéria Santos (REPUBLIC-BA), pela aprovação do PL 940/2026, e do PL nº 5.690/2026 e PL nº 5.691/2026, apensados, com substitutivo.",
-      "data": "2026-12-19T21:53",
-      "situacao": "",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667630",
-      "api": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667630"
-    }
-  ],
+  "materias": [],
   "votacoes": [],
   "eventos": []
 }
