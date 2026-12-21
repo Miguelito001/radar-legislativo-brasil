@@ -1,7 +1,7 @@
 {
   "formato": "radar-legislativo-hoje-v1",
-  "dia": "2026-12-20",
-  "consultadoEm": "2026-12-20T09:14:00.465Z",
+  "dia": "2026-12-21",
+  "consultadoEm": "2026-12-21T05:37:02.576Z",
   "fuso": "America/Sao_Paulo",
   "escopo": "Apenas apresentações de matérias, votações e eventos com data do dia no horário de Brasília; não representa todas as tramitações federais. Senado: apresentações entre matérias atualizadas. Sem cobertura integral de votações e eventos do Senado ou de matérias do Congresso Nacional.",
   "fontesConsultadas": [
@@ -13,5 +13,42 @@
   "falhas": [],
   "materias": [],
   "votacoes": [],
-  "eventos": []
+  "eventos": [
+    {
+      "id": 85806,
+      "data": "2026-12-21T09:00",
+      "descricao": "Discussão e votação do relatório do coordenador, Dep. Antonio Brito\r\n <p><strong>Discussão e votação do Relatório do Coordenador, Deputado Antonio Brito.</strong></p>",
+      "situacao": "Convocada",
+      "local": "Anexo II, Plenário 09",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85806",
+      "origem": "camara"
+    },
+    {
+      "id": 85785,
+      "data": "2026-12-21T10:00",
+      "descricao": "Discussão e votação de propostas legislativas",
+      "situacao": "Convocada",
+      "local": "Anexo II, Plenário 12",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85785",
+      "origem": "camara"
+    },
+    {
+      "id": 85802,
+      "data": "2026-12-21T10:00",
+      "descricao": "Sessão Deliberativa Extraordinária Semipresencial (AM nº 123/2020)",
+      "situacao": "Convocada",
+      "local": "Plenário da Câmara dos Deputados",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85802",
+      "origem": "camara"
+    },
+    {
+      "id": 85799,
+      "data": "2026-12-21T15:00",
+      "descricao": "Políticas públicas para as pessoas com deficiência no período de 2023 a 2026 e planejamento governamental de 2027 a 2030\r\n Convidados:\r\n\r\n. FRANCISCO ALEXANDRE DOURADO MAPURUNGA, Diretor de Políticas de Educação Especial na Perspectiva Inclusiva do Ministério da Educação - MEC; (CONFIRMADO)\r\n. CLEUNICE BOHN DE LIMA, Presidente da Federação Brasileira das Associações de Síndrome de Down; (CONFIRMADA)\r\n. ROBERTO TINÉ, Presidente do Conselho Nacional dos Direitos da Pessoa com Deficiência - CONADE; (CONFIRMADO)\r\n. DEILA DO NASCIMENTO MARTINS CAVALCANTE, Presidente do Conselho Nacional dos Direitos da Criança e do Adolescente - Conanda;\r\n. ALEXANDRE DA SILVA, Presidente do Conselho Nacional dos Direitos da Pessoa Idosa;\r\n. IVANA CLÁUDIA LEAL DE SOUZA, Presidente do Conselho Nacional dos Direitos Humanos - CNDH;\r\n. LUCIANA VIEGAS, representante do Vidas negras importam - VNDI; (CONFIRMADA)\r\n. CARLOS DE SOUZA MACIEL, Diretor do Sindicato dos Professores do Distrito Federal - SINPRO-DF - e da Central Única dos Trabalhadores do Distrito Federal - CUT-DF. (CONFIRMADO)\r\n\r\nEm atendimento ao Requerimento nº 46/2026-CPD, de autoria da deputada Erika Kokay.",
+      "situacao": "Convocada",
+      "local": "Anexo II, Plenário 13",
+      "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85799",
+      "origem": "camara"
+    }
+  ]
 }
