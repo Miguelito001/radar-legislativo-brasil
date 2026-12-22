@@ -1,7 +1,7 @@
 {
   "formato": "radar-legislativo-hoje-v1",
   "dia": "2026-12-22",
-  "consultadoEm": "2026-12-22T06:42:10.485Z",
+  "consultadoEm": "2026-12-22T15:52:16.202Z",
   "fuso": "America/Sao_Paulo",
   "escopo": "Apenas apresentações de matérias, votações e eventos com data do dia no horário de Brasília; não representa todas as tramitações federais. Senado: apresentações entre matérias atualizadas. Sem cobertura integral de votações e eventos do Senado ou de matérias do Congresso Nacional.",
   "fontesConsultadas": [
@@ -11,7 +11,49 @@
     "camara-eventos"
   ],
   "falhas": [],
-  "materias": [],
+  "materias": [
+    {
+      "key": "camara:2668184",
+      "id": "2668184",
+      "origem": "camara",
+      "casa": "Câmara",
+      "tipo": "INC",
+      "numero": "1852",
+      "ano": "2026",
+      "ementa": "Sugere ao Ministério da Saúde que adote medidas para fortalecer o enfrentamento da tuberculose, conforme as recomendações da CEXTUBER.",
+      "data": "2026-12-22T09:21",
+      "situacao": "",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668184",
+      "api": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668184"
+    },
+    {
+      "key": "camara:2668183",
+      "id": "2668183",
+      "origem": "camara",
+      "casa": "Câmara",
+      "tipo": "PL",
+      "numero": "6814",
+      "ano": "2026",
+      "ementa": "Dispõe sobre a extinção gradual das cédulas de real de maiores valores nominais, mediante o estabelecimento de cronograma para sua gradativa retirada de circulação, desmonetização e recolhimento, e prevê medidas de incentivo à inclusão financeira e aos meios eletrônicos de pagamento.",
+      "data": "2026-12-22T08:40",
+      "situacao": "",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668183",
+      "api": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668183"
+    },
+    {
+      "key": "senado:177229",
+      "id": "177229",
+      "origem": "senado",
+      "casa": "Senado",
+      "tipo": "RQS",
+      "numero": "00976",
+      "ano": "2026",
+      "ementa": "Requer voto de aplauso à estudante Maria Laura Rodrigues de Pádua pela medalha de ouro nacional na 21ª edição da Olimpíada Brasileira de Matemática das Escolas Públicas (OBMEP 2026).",
+      "data": "2026-12-22",
+      "situacao": "",
+      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177229"
+    }
+  ],
   "votacoes": [],
   "eventos": [
     {
