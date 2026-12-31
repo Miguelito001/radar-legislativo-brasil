@@ -1,7 +1,7 @@
 {
   "formato": "radar-legislativo-hoje-v1",
-  "dia": "2026-12-30",
-  "consultadoEm": "2026-12-30T19:29:38.968Z",
+  "dia": "2026-12-31",
+  "consultadoEm": "2026-12-31T09:24:12.219Z",
   "fuso": "America/Sao_Paulo",
   "escopo": "Apenas apresentações de matérias, votações e eventos com data do dia no horário de Brasília; não representa todas as tramitações federais. Senado: apresentações entre matérias atualizadas. Sem cobertura integral de votações e eventos do Senado ou de matérias do Congresso Nacional.",
   "fontesConsultadas": [
@@ -11,89 +11,7 @@
     "camara-eventos"
   ],
   "falhas": [],
-  "materias": [
-    {
-      "key": "camara:2668635",
-      "id": "2668635",
-      "origem": "camara",
-      "casa": "Câmara",
-      "tipo": "DOC",
-      "numero": "2363",
-      "ano": "2026",
-      "ementa": "Ofício CN nº 360, de 2026, que encaminha autógrafo da Resolução do Congresso Nacional n° 1, de 2026.",
-      "data": "2026-12-30T11:52",
-      "situacao": "",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668635",
-      "api": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668635"
-    },
-    {
-      "key": "camara:2668634",
-      "id": "2668634",
-      "origem": "camara",
-      "casa": "Câmara",
-      "tipo": "DOC",
-      "numero": "2362",
-      "ano": "2026",
-      "ementa": "Ofício CN nº 364, de 2026, que encaminha autógrafo da Resolução do Congresso Nacional n° 2, de 2026.",
-      "data": "2026-12-30T11:52",
-      "situacao": "",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668634",
-      "api": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668634"
-    },
-    {
-      "key": "camara:2668636",
-      "id": "2668636",
-      "origem": "camara",
-      "casa": "Câmara",
-      "tipo": "DOC",
-      "numero": "2364",
-      "ano": "2026",
-      "ementa": "OFSF 1950/2026, que comunica a remessa de Projeto de Lei à sanção.",
-      "data": "2026-12-30T11:16",
-      "situacao": "",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668636",
-      "api": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668636"
-    },
-    {
-      "key": "senado:177265",
-      "id": "177265",
-      "origem": "senado",
-      "casa": "Senado",
-      "tipo": "SUG",
-      "numero": "00050",
-      "ano": "2026",
-      "ementa": "Dispõe sobre \"Pregabalina e duloxetina no SUS para o tratamento da fibromialgia\".",
-      "data": "2026-12-30",
-      "situacao": "",
-      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177265"
-    },
-    {
-      "key": "senado:177264",
-      "id": "177264",
-      "origem": "senado",
-      "casa": "Senado",
-      "tipo": "SUG",
-      "numero": "00049",
-      "ano": "2026",
-      "ementa": "Propõe \"piso salarial de R$ 5.550/40h semanais para designer júnior (gráfico, produto, industrial)\".",
-      "data": "2026-12-30",
-      "situacao": "",
-      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177264"
-    },
-    {
-      "key": "senado:177262",
-      "id": "177262",
-      "origem": "senado",
-      "casa": "Senado",
-      "tipo": "REQ",
-      "numero": "00450",
-      "ano": "2026",
-      "ementa": "Requer licença para desempenhar missão oficial, a fim de participar da Missão Empresarial NRF 2027, em Nova Iorque e Miami, Estados Unidos da América.",
-      "data": "2026-12-30",
-      "situacao": "",
-      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177262"
-    }
-  ],
+  "materias": [],
   "votacoes": [],
   "eventos": []
 }
