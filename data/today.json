@@ -1,7 +1,7 @@
 {
   "formato": "radar-legislativo-hoje-v1",
-  "dia": "2026-12-31",
-  "consultadoEm": "2026-12-31T23:35:18.252Z",
+  "dia": "2027-01-01",
+  "consultadoEm": "2027-01-01T06:50:34.771Z",
   "fuso": "America/Sao_Paulo",
   "escopo": "Apenas apresentações de matérias, votações e eventos com data do dia no horário de Brasília; não representa todas as tramitações federais. Senado: apresentações entre matérias atualizadas. Sem cobertura integral de votações e eventos do Senado ou de matérias do Congresso Nacional.",
   "fontesConsultadas": [
@@ -11,35 +11,7 @@
     "camara-eventos"
   ],
   "falhas": [],
-  "materias": [
-    {
-      "key": "camara:2668643",
-      "id": "2668643",
-      "origem": "camara",
-      "casa": "Câmara",
-      "tipo": "MPV",
-      "numero": "1412",
-      "ano": "2026",
-      "ementa": "Altera a Lei Complementar nº 235, de 27 de agosto de 2026, para dispor sobre a apuração e o rateio da subvenção econômica aos produtores e às cooperativas de produtores de etanol hidratado e sobre o compartilhamento de dados e documentos fiscais para essa finalidade.",
-      "data": "2026-12-31T00:00",
-      "situacao": "",
-      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668643",
-      "api": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2668643"
-    },
-    {
-      "key": "senado:177268",
-      "id": "177268",
-      "origem": "senado",
-      "casa": "Senado",
-      "tipo": "MPV",
-      "numero": "01412",
-      "ano": "2026",
-      "ementa": "Altera a Lei Complementar nº 235, de 27 de agosto de 2026, para dispor sobre a apuração e o rateio da subvenção econômica aos produtores e às cooperativas de produtores de etanol hidratado e sobre o compartilhamento de dados e documentos fiscais para essa finalidade.",
-      "data": "2026-12-31",
-      "situacao": "",
-      "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177268"
-    }
-  ],
+  "materias": [],
   "votacoes": [],
   "eventos": []
 }
